@@ -5,3 +5,8 @@ Erreurs mécaniques :
 - Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis
  
 Erreurs réseau :
+
+- Impossibilité de connexion à un point d'accès
+- Erreurs lors de requête à l'API Dolibarr
+  - Timeout
+  - Non autorisé
