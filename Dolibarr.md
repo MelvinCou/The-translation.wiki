@@ -195,5 +195,8 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
   "dluo": "2024-09-02"
 }`
 
+### Collection Postman
 
+Lien pour télécharger la collection Postman : 
+[Dolibarr API.postman_collection.json](https://github.com/user-attachments/files/16839014/Dolibarr.API.postman_collection.json)
 
