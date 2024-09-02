@@ -5,7 +5,9 @@
 * https://docs.m5stack.com/en/unit/rfid
 * https://docs.m5stack.com/en/unit/hub
 * http://docs.m5stack.com/en/core/m5go
-* https://docs.m5stack.com/en/arduino/arduino_ide
+* IDE
+  * Arduino IDE https://docs.m5stack.com/en/arduino/arduino_ide
+  * PlatformIO https://docs.platformio.org/en/stable/boards/espressif32/m5stack-core-esp32.html
 
 # Dolibarr
 
