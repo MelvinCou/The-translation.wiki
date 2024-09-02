@@ -22,12 +22,12 @@ Liste des cas pouvant entraîner des erreurs
 
 | Intitulé           | Criticité | Solution | Impact
 | :----------------- | :-------: | :------  | :-----
-| Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis | Haute | Nécessite une intervention externe. | Arrêt du système en cas d'erreur de lecture d'un colis.
+| Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis | Haute | Nécessite une intervention externe. | Arrêt de la chaîne en cas d'erreur de lecture d'un colis. Elle reprend lorsque la lecture est effective.
 
 ### Erreurs réseau
 
 | Intitulé           | Criticité | Solution | Impact
 | :----------------- | :-------: | :------  | :-----
 | Impossibilité de connexion à un point d'accès | Haute | Affichage erreur. Nécessite intervention externe. | Arrêt de la chaîne.
-| API Dolibarr : Temps morts | Moyenne | Stockage des données à envoyer dans une liste.  | Si la liste est pleine, Arrêt du système.
-| API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Affichage erreur. Nécessite intervention externe.  | Arrêt du système.
+| API Dolibarr : Temps morts | Moyenne | Stockage des données à envoyer dans une liste.  | Si la liste est pleine, Arrêt de la chaîne.
+| API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Affichage erreur. Nécessite intervention externe.  | Arrêt de la chaîne.
