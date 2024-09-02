@@ -5,3 +5,4 @@
 * https://docs.m5stack.com/en/unit/rfid
 * https://docs.m5stack.com/en/unit/hub
 * http://docs.m5stack.com/en/core/m5go
+* https://docs.m5stack.com/en/arduino/arduino_ide
