@@ -11,3 +11,5 @@ Capteur ENV II|1|[m5-docs](https://docs.m5stack.com/en/unit/envII)|Capteur humid
 Moteur pas-à-pas|1|[datasheet](https://www.datasheetcafe.com/17hs4023-datasheet-stepper-motor/)|Moteur à haute force 17HS4023 (pas précis, puissant)
 Servomoteur|1|[datasheet](https://components101.com/sites/default/files/component_datasheet/SG90%20Servo%20Motor%20Datasheet.pdf)|Petit servomoteur (précis, pas puissant)
 Cables GROVE|7|[m5-docs](https://docs.m5stack.com/en/accessory/cable/grove_cable)|Cables 2 pins data, 1 pin +, 1 pin -
+Alimentation DC 9V 1A|1||
+Breadboard|1||Platine d'experimentation
