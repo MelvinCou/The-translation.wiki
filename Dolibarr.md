@@ -121,7 +121,7 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
         "duration": ""
     }`
 
-**Warehouse **:
+**Warehouse ** :
 `{
         "libelle": "A",
         "label": "A",
