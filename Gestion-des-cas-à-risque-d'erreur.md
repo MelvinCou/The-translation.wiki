@@ -22,7 +22,7 @@ Liste des cas pouvant entraîner des erreurs
 
 | Intitulé           | Criticité | Solution | Impact
 | :----------------- | :-------: | :------  | :-----
-| Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis | Haute | En cas d'erreur répétée de lecture, ou plus de colis lu depuis un certain temps : affichage erreur. <br> Nécessite une intervention externe. | Arrêt de la chaîne. Elle reprend lorsque la lecture est effective.
+| Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis | Haute | En cas d'erreur répétée de lecture, ou aucun colis lu depuis un certain temps : affichage erreur. <br> Nécessite une intervention externe. | Arrêt de la chaîne. Elle reprend lorsque la lecture est effective.
 | Colis scanné mais "perdu" | Haute | Si le colis scanné n'est pas arrivé au capteur fin de course au bout de X temps : affichage erreur. <br> Nécessite une intervention externe. | Arrêt de la chaîne.
 
 ### Erreurs réseau
