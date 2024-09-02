@@ -19,3 +19,4 @@
 
 * [An Introduction to Grafcets](https://www.plcdev.com/introduction_grafcets)
 * [C/C++ Multi-Threaded Programming](https://www.bogotobogo.com/cplusplus/multithreaded.php)
+* [Documentation PlatformIO](https://docs.platformio.org/en/latest/integration/ide/pioide.html)
