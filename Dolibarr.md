@@ -1,3 +1,7 @@
+# Principes généraux
+
+Cette application permet en partie la gestion de stock d’entrepôt de produits prédéfinis. Le convoyeur devra donc scanner un paquet afin de connaître son type et sa quantité, et l'envoyer à l'entrepôt approprié.
+
 # Utilisation de l'API
 
 Pour utiliser l'API Dolibarr, il faut avoir généré une clé API (lors de la création d'un utilisateur via l'interface administrateur).
