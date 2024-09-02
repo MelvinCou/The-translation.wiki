@@ -16,7 +16,7 @@ Liste des cas pouvant entraîner des erreurs
 
 | Intitulé           | Criticité | Solution | Impact
 | :----------------- | :-------: | :------  | :-----
-| Coupure de courant | Haute     | Non pris en charge. Le système repart de son état initiale à chaque démarrage. | Risque d'incohérences générales
+| Coupure de courant | Haute     | Non pris en charge. Le système repart de son état initiale à chaque démarrage. | Risque d'incohérences générales.
 
 ### Erreurs mécaniques
 
