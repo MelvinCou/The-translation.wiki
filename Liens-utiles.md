@@ -12,8 +12,8 @@
 # Dolibarr
 
 * [Wiki Dolibarr](https://wiki.dolibarr.org)
-* https://wiki.dolibarr.org/index.php?title=Module_Web_Services_API_REST_(d%C3%A9veloppeur)
-* https://hub.docker.com/r/dolibarr/dolibarr
+* [API REST Dolibarr](https://wiki.dolibarr.org/index.php?title=Module_Web_Services_API_REST_(d%C3%A9veloppeur))
+* [Image Docker](https://hub.docker.com/r/dolibarr/dolibarr)
 
 # Divers
 
