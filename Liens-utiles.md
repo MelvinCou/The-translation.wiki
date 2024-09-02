@@ -21,3 +21,9 @@
 * [C/C++ Multi-Threaded Programming](https://www.bogotobogo.com/cplusplus/multithreaded.php)
 * [Documentation PlatformIO](https://docs.platformio.org/en/latest/integration/ide/pioide.html)
 * [Comment rédiger une stratégie de test](https://ittestgroup.com/conseils-actualites/comment-rediger-un-document-de-strategie-de-test/)
+
+## CI avec PlatformIO
+
+* [pio ci](https://docs.platformio.org/en/stable/core/userguide/cmd_ci.html)
+* [Analyse de code](https://docs.platformio.org/en/stable/advanced/static-code-analysis/index.html) pris en charge (par exemple [Clang-Tidy](https://docs.platformio.org/en/stable/advanced/static-code-analysis/tools/clang-tidy.html))
+* Intégration avec [Github Action](https://docs.platformio.org/en/stable/integration/ci/github-actions.html)
