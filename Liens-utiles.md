@@ -25,5 +25,5 @@
 ## CI avec PlatformIO
 
 * [pio ci](https://docs.platformio.org/en/stable/core/userguide/cmd_ci.html)
-* [Analyse de code](https://docs.platformio.org/en/stable/advanced/static-code-analysis/index.html) pris en charge (par exemple [Clang-Tidy](https://docs.platformio.org/en/stable/advanced/static-code-analysis/tools/clang-tidy.html))
+* [Analyse de code](https://docs.platformio.org/en/stable/advanced/static-code-analysis/index.html) (par exemple [Clang-Tidy](https://docs.platformio.org/en/stable/advanced/static-code-analysis/tools/clang-tidy.html))
 * Intégration avec [Github Action](https://docs.platformio.org/en/stable/integration/ci/github-actions.html)
