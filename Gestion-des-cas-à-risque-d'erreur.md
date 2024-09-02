@@ -9,4 +9,4 @@ Erreurs réseau :
 - Impossibilité de connexion à un point d'accès
 - Erreurs lors de requête à l'API Dolibarr
   - Temps morts (timeout)
-  - Non autorisé
+  - Non autorisé (clé d'API obsolète)
