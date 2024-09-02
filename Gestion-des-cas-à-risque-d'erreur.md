@@ -1,4 +1,6 @@
-Liste des cas pouvant entraîner des erreurs :
+## Légende
+
+Intitulé : nom de l'erreur
 
 Criticité :
 
@@ -6,20 +8,24 @@ Criticité :
 - Moyenne
 - Faible
 
-Erreurs électriques :
+## Liste des erreurs
+
+Liste des cas pouvant entraîner des erreurs
+
+###  Erreurs électriques
 
 | Intitulé           | Criticité | Solution
 | :----------------- | :-------: | :------
 | Coupure de courant | Haute     | Non pris en charge. Le système repart de son état initiale à chaque démarrage.
 
 
-Erreurs mécaniques :
+### Erreurs mécaniques
 
 | Intitulé           | Criticité | Solution
 | :----------------- | :-------: | :------
 | Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis | Haute | Non pris en charge. Arrêt du système en cas d'erreur de lecture d'un colis. Nécessite une intervention externe.
 
-Erreurs réseau :
+### Erreurs réseau
 
 | Intitulé           | Criticité | Solution
 | :----------------- | :-------: | :------
