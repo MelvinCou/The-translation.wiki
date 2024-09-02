@@ -23,6 +23,6 @@ Erreurs réseau :
 
 | Intitulé           | Criticité | Solution
 | :----------------- | :-------: | :------
-| Impossibilité de connexion à un point d'accès | Haute | Affichage erreur. Nécessite intervention externe.
+| Impossibilité de connexion à un point d'accès | Haute | Affichage erreur. Arrêt du système. Nécessite intervention externe.
 | API Dolibarr : Temps morts | Moyenne | Stockage des données à envoyer dans une liste. Si la liste est pleine, Arrêt du système.
-| API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Affichage erreur. Arrêt du système.
+| API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Affichage erreur. Arrêt du système. Nécessite intervention externe.
