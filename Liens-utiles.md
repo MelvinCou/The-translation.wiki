@@ -20,3 +20,4 @@
 * [An Introduction to Grafcets](https://www.plcdev.com/introduction_grafcets)
 * [C/C++ Multi-Threaded Programming](https://www.bogotobogo.com/cplusplus/multithreaded.php)
 * [Documentation PlatformIO](https://docs.platformio.org/en/latest/integration/ide/pioide.html)
+* [Comment rédiger une stratégie de test](https://ittestgroup.com/conseils-actualites/comment-rediger-un-document-de-strategie-de-test/)
