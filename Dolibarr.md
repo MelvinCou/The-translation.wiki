@@ -21,7 +21,7 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
 
 ### Schéma json des entités identifiées
 
-**Product **:
+**Product ** :
     `{
         "label": "string",
         "description": "",
