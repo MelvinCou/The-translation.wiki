@@ -38,4 +38,4 @@ Liste des cas pouvant entraîner des erreurs
 | Intitulé           | Criticité | Solution | Impact
 | :----------------- | :-------: | :------  | :-----
 | Dolibarr retourne excès en stock | Moyenne | Affichage erreur du colis à enlever de la chaîne. Nécessite intervention externe. | Arrêt de la chaîne.
-| Problème Configuration  | Haute | Si une des machines à état n'est pas prête mais que les autres oui, afficher message d'erreur et reboot. | La chaîne ne peut pas démarrer tant que tout n'est pas prêt.
+| Problème Configuration  | Haute | Si une des machines à état n'est pas prête au bout de X temps mais que les autres oui, afficher message d'erreur et reboot. | La chaîne ne peut pas démarrer tant que tout n'est pas prêt.
