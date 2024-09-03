@@ -21,7 +21,7 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
 
 ### Schéma json des entités identifiées
 
-**Product ** :
+**Product :**
     `{
         "label": "string",
         "description": "",
@@ -121,7 +121,7 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
         "duration": ""
     }`
 
-**Warehouse ** :
+**Warehouse :**
 `{
         "libelle": "A",
         "label": "A",
@@ -182,7 +182,7 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
         "specimen": 0
     }`
 
-**StockMovement** :
+**StockMovement :**
 `{
   "product_id": 0,
   "warehouse_id": 0,
