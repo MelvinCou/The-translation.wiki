@@ -30,7 +30,7 @@ Liste des cas pouvant entraîner des erreurs
 | Intitulé           | Criticité | Solution | Impact
 | :----------------- | :-------: | :------  | :-----
 | Impossibilité de connexion à un point d'accès | Haute | Affichage erreur. Nécessite intervention externe. | Arrêt de la chaîne.
-| API Dolibarr : Temps morts | Moyenne | Stockage des données à envoyer dans une liste et envoi au fur et à mesure  | Si le capteur de présence détecte un colis mais qu'il n'a pas encore eu d'indication de direction à prendre, Arrêt de la chaîne. <br> Si la liste est pleine, arrêt de la chaîne.
+| API Dolibarr : Temps morts | Moyenne | Stockage des données à envoyer dans une file FIFO et envoi au fur et à mesure  | Si le capteur de présence détecte un colis mais qu'il n'a pas encore eu d'indication de direction à prendre, Arrêt de la chaîne. <br> Si la liste est pleine, arrêt de la chaîne.
 | API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Affichage erreur. Nécessite intervention externe.  | Arrêt de la chaîne.
 
 ### Erreurs Gestion
