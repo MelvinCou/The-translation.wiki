@@ -1,0 +1,28 @@
+## Problématique
+
+Le controller doit être configurable sans avoir à recompiler le projet.
+
+Éléments configurables (liste à compléter) :
+
+- Wifi
+  - SSID
+  - Mot de passe
+- API Dolibarr
+  - URL
+  - Clé d'API
+
+## Solutions
+
+### Communication série filaire
+
+L'utilisateur doit exécuter des commandes sur un terminal pour lire/modifier la configuration du controller.
+
+S'inspirer des [commandes AT](https://docs.espressif.com/projects/esp-at/en/release-v2.2.0.0_esp8266/AT_Command_Set/index.html).
+
+### Serveur Web
+
+Lib : https://registry.platformio.org/libraries/gerlech/WebConfig
+
+Inconvénients :
+
+- indisponible en cas de défaillance réseau
