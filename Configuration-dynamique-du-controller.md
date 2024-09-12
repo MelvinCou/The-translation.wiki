@@ -10,6 +10,9 @@ Le controller doit être configurable sans avoir à recompiler le projet.
 - API Dolibarr
   - URL
   - Clé d'API
+- Chaine
+  - Vitesse du tapis
+  - ...
 
 ## Solutions
 
