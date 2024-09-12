@@ -14,3 +14,8 @@ Servomoteur|1|[datasheet](https://components101.com/sites/default/files/componen
 Cables GROVE|7|[m5-docs](https://docs.m5stack.com/en/accessory/cable/grove_cable)|Cables 2 pins data, 1 pin +, 1 pin -
 Alimentation DC 9V 1A|1||
 Breadboard|1||Platine d'experimentation
+
+
+## Datasheet
+
+[esp32](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf&ved=2ahUKEwiywtKW2L2IAxVkVaQEHbrHFFQQFnoECAkQAQ&usg=AOvVaw0aPqs26KTwgQAQ33yEvdPB)
