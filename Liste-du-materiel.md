@@ -18,4 +18,4 @@ Breadboard|1||Platine d'experimentation
 
 ## Datasheet
 
-[esp32](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf&ved=2ahUKEwiywtKW2L2IAxVkVaQEHbrHFFQQFnoECAkQAQ&usg=AOvVaw0aPqs26KTwgQAQ33yEvdPB)
+EN - [esp32](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf&ved=2ahUKEwiywtKW2L2IAxVkVaQEHbrHFFQQFnoECAkQAQ&usg=AOvVaw0aPqs26KTwgQAQ33yEvdPB)
