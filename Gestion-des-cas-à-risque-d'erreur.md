@@ -45,4 +45,4 @@ Liste des cas pouvant entraîner des erreurs
 
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
-| Problème Configuration  | Haute | | Si une des machines à état n'est pas prête au bout de X temps mais que les autres oui, afficher message d'erreur et reboot. | La chaîne ne peut pas démarrer tant que tout n'est pas prêt.
+| Problème Configuration  | Haute | Le système ne peut pas démarrer. | Si une des machines à état n'est pas prête au bout de X temps mais que les autres oui, afficher message d'erreur et reboot. | La chaîne ne peut pas démarrer tant que tout n'est pas prêt.
