@@ -29,15 +29,16 @@ Liste des cas pouvant entraîner des erreurs
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
 | Colis serrés sur le tapis | Haute | Scan d'un ou plusieurs colis empêché | En cas d'erreur répétée de lecture, ou aucun colis lu depuis un certain temps : affichage erreur. | Arrêt de la chaîne. Elle reprend lorsque la lecture est effective. Nécessite une intervention externe.
-| Colis scanné mais "perdu" | Haute | Un colis | Si le colis scanné n'est pas arrivé au capteur fin de course au bout de X temps : affichage erreur. <br> Nécessite une intervention externe. | Arrêt de la chaîne.
+| Colis scanné mais "perdu" | Haute | Un colis a été scanné, mais n'est pas détecté par le capteur enfin de chaîne | Si le colis scanné n'est pas arrivé au capteur fin de course au bout de X temps : affichage erreur. | Arrêt de la chaîne. Nécessite une intervention externe.
 
 ### Erreurs réseau
 
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
-| Impossibilité de connexion à un point d'accès | Haute | Affichage erreur. Nécessite intervention externe. | Arrêt de la chaîne.
-| API Dolibarr : Temps morts | Moyenne | Stockage des données à envoyer dans une file FIFO et envoi au fur et à mesure  | Si le capteur de présence détecte un colis mais qu'il n'a pas encore eu d'indication de direction à prendre, Arrêt de la chaîne. <br> Si la liste est pleine, arrêt de la chaîne.
-| API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Affichage erreur. Nécessite intervention externe.  | Arrêt de la chaîne.
+| Impossibilité de connexion à un point d'accès | Haute | Connexion à l'API Dolibarr impossible | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe.
+| API Dolibarr : Temps morts | Moyenne | Connexion à l'API Dolibarr altérée | Stockage des données à envoyer dans une file FIFO et envoi au fur et à mesure | Si le capteur de présence détecte un colis mais qu'il n'a pas encore eu d'indication de direction à prendre, Arrêt de la chaîne. <br> Si la liste est pleine, arrêt de la chaîne.
+| API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Connexion à l'API Dolibarr impossible | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe pour reconfiguration.
+| Dolibarr retourne erreur | Moyenne | Entrepôt cible du colis inconnu | Le colis est placé dans l'entrepôt par défaut. | Collecter les colis qui présentent des erreurs et les rassembler.
 
 ### Erreurs Gestion
 
