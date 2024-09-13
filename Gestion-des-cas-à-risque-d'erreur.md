@@ -42,6 +42,8 @@ Liste des cas pouvant entraîner des erreurs
 
 ## Diagramme
 
+[Documentation Mermaid](https://mermaid.js.org/syntax/sequenceDiagram.html)
+
 ```mermaid
 sequenceDiagram
     Alice->>John: Hello John, how are you?
