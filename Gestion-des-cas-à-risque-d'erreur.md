@@ -38,11 +38,11 @@ Liste des cas pouvant entraîner des erreurs
 | Impossibilité de connexion à un point d'accès | Haute | Connexion à l'API Dolibarr impossible | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe pour reconfiguration.
 | API Dolibarr : Non autorisé (clé d'API obsolète) | Moyenne | Connexion à l'API Dolibarr impossible | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe pour reconfiguration.
 | API Dolibarr : Temps morts | Moyenne | Connexion à l'API Dolibarr altérée | Stockage des données à envoyer dans une file FIFO et envoi au fur et à mesure | Si le capteur de présence détecte un colis mais qu'il n'a pas encore eu d'indication de direction à prendre, Arrêt de la chaîne. <br> Si la liste est pleine, arrêt de la chaîne.
+| Dolibarr retourne excès en stock | Moyenne | Entrepôt cible plein | Le colis est placé dans l'entrepôt par défaut. | Collecter les colis qui présentent des erreurs et les rassembler.
 | Dolibarr retourne erreur | Moyenne | Entrepôt cible du colis inconnu | Le colis est placé dans l'entrepôt par défaut. | Collecter les colis qui présentent des erreurs et les rassembler.
 
 ### Erreurs Gestion
 
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
-| Dolibarr retourne excès en stock | Moyenne | | Affichage erreur du colis à enlever de la chaîne. Nécessite intervention externe. | Arrêt de la chaîne.
 | Problème Configuration  | Haute | | Si une des machines à état n'est pas prête au bout de X temps mais que les autres oui, afficher message d'erreur et reboot. | La chaîne ne peut pas démarrer tant que tout n'est pas prêt.
