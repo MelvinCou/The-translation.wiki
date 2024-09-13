@@ -9,11 +9,14 @@ sequenceDiagram
     participant SM as Servomoteur destination
     participant CF as Capteur fin
    
+    critical Initialisation
+        C-->C: Saisie et/ou lecture de la configuration
+    end
     
     C->>M: Allumer moteur
     activate M
 
-    note over C,SM: Plusieurs colis peuvent être presents,<br/>la sequence s'éxécute en parallèle
+    note over C,SM: Plusieurs colis peuvent être presents,<br/>la sequence s’exécute en parallèle
 
     loop Pour chaque packet
         CR->>C: Scan tag RFID
