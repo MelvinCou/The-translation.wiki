@@ -2,13 +2,39 @@
 
 ```mermaid
 sequenceDiagram
+    participant M as Moteur convoyeur
     participant C as Controlleur
-    participant M as Moteur
-    C->>M: Alume le moteur
-    create participant D as Dolibarr
-    C->>D: Test
-    D-->>C: Réponse
-    destroy D
-    C-xD: Salut
-    C->>M: Test 2
+    participant CR as Capteur RFID
+    participant D as API Dolibarr
+    participant SM as Servomoteur destination
+    participant CF as Capteur fin
+   
+    
+    C->>M: Allumer moteur
+    activate M
+
+    loop Pour chaque packet
+        CR->>C: Scan tag RFID
+        C->>D: Envoi tag produit
+        D-->>C: Réponse Entrepôt
+        alt destination valide
+            C->>SM: Bouger vers destination
+        else destination valide / erreur API
+            C->>SM: Bouger vers destination par défaut
+            C-->C: Signaler erreur
+        end
+        C->>D: Création stock mouvement
+        D-->>C: Réponse création
+        break Erreur API
+            C->>M: Arrêt moteur
+            C-->C: Signaler erreur critique
+        end
+        critical Attendre passage du colis
+            CF->>C: colis à atteint la fin
+        option Timeout (aucune réponse)
+            C->>M: Arrêt moteur
+            C-->C: Signaler erreur critique
+        end
+    end
+    deactivate M
 ```
