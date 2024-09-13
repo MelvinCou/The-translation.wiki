@@ -12,7 +12,7 @@ Le controller doit être configurable sans avoir à recompiler le projet.
   - Clé d'API
 - Chaine
   - Vitesse du tapis
-  - ...
+  - Délai maximum entre chaque scan de colis
 
 ## Solutions
 
