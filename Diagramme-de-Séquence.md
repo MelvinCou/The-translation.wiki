@@ -13,6 +13,8 @@ sequenceDiagram
     C->>M: Allumer moteur
     activate M
 
+    note over C,SM: Plusieurs colis peuvent être presents,<br/>la sequence s'éxécute en parallèle
+
     loop Pour chaque packet
         CR->>C: Scan tag RFID
         C->>D: Envoi tag produit
