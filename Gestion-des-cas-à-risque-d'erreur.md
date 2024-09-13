@@ -41,7 +41,7 @@ Liste des cas pouvant entraîner des erreurs
 | Dolibarr retourne excès en stock | Moyenne | Entrepôt cible plein. | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe.
 | Dolibarr retourne erreur | Moyenne | Entrepôt cible du colis inconnu. | Le colis est placé dans l'entrepôt par défaut. | Collecter les colis qui présentent des erreurs et les rassembler.
 
-### Erreurs Gestion
+### Erreurs autre
 
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
