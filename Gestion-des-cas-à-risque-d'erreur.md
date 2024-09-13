@@ -39,7 +39,7 @@ Liste des cas pouvant entraîner des erreurs
 | API Dolibarr : Non autorisé (clé d'API obsolète) | Haute | Connexion à l'API Dolibarr impossible. | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe pour reconfiguration.
 | API Dolibarr : Temps morts | Moyenne | Connexion à l'API Dolibarr instable. | Stockage des données à envoyer dans une file FIFO et envoi au fur et à mesure | Si le capteur de présence détecte un colis mais qu'il n'a pas encore eu d'indication de direction à prendre, arrêt de la chaîne. <br> Si la liste est pleine, arrêt de la chaîne.
 | Dolibarr retourne excès en stock | Moyenne | Entrepôt cible plein. | Affichage erreur. | Arrêt de la chaîne. Nécessite intervention externe.
-| Dolibarr retourne erreur | Moyenne | Entrepôt cible du colis inconnu. | Le colis est placé dans l'entrepôt par défaut. | Collecter les colis qui présentent des erreurs et les rassembler.
+| Dolibarr retourne erreur | Moyenne | Entrepôt cible du colis inconnu. | Affichage erreur. Le colis est placé dans l'entrepôt par défaut. | Collecter les colis qui présentent des erreurs et les rassembler.
 
 ### Erreurs autre
 
