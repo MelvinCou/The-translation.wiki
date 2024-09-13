@@ -1,4 +1,4 @@
-[Documentation Mermaid](https://mermaid.js.org/syntax/sequenceDiagram.html)
+# Phase production
 
 ```mermaid
 sequenceDiagram
@@ -38,3 +38,7 @@ sequenceDiagram
     end
     deactivate M
 ```
+
+# Liens
+
+[Documentation Diagrammes Mermaid](https://mermaid.js.org/syntax/sequenceDiagram.html)
