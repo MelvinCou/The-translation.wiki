@@ -22,7 +22,8 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
 ### Schéma json des entités identifiées
 
 **Product :**
-    `{
+    ```json
+{
         "label": "string",
         "description": "",
         "other": null,
@@ -119,7 +120,8 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
         "date_validation": null,
         "specimen": 0,
         "duration": ""
-    }`
+    }
+```
 
 **Warehouse :**
 ```json
