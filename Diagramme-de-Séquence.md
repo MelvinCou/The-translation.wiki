@@ -7,7 +7,7 @@ sequenceDiagram
     participant CR as Capteur RFID
     participant D as API Dolibarr
     participant SM as Servomoteur destination
-    participant CF as Capteur fin
+    participant CP as Capteur présence colis
    
     critical Initialisation
         C-->C: Saisie et/ou lecture de la configuration
@@ -22,11 +22,14 @@ sequenceDiagram
         CR->>C: Scan tag RFID
         C->>D: Envoi tag produit
         D-->>C: Réponse Entrepôt
-        alt destination valide
-            C->>SM: Bouger vers destination
-        else destination valide / erreur API
-            C->>SM: Bouger vers destination par défaut
-            C-->C: Signaler erreur
+        critical Destination valide
+                C->>SM: Bouger vers destination
+            option Destination invalide
+                C->>SM: Bouger vers destination par défaut
+                C-->C: Signaler avertissement
+            option Erreur API
+                C->>M: Arrêt moteur
+                C-->C: Signaler erreur critique
         end
         C->>D: Création stock mouvement
         D-->>C: Réponse création
@@ -35,7 +38,7 @@ sequenceDiagram
             C-->C: Signaler erreur critique
         end
         critical Attendre passage du colis
-            CF->>C: colis à atteint la fin
+            CP->>C: colis à atteint la fin
         option Timeout (aucune réponse)
             C->>M: Arrêt moteur
             C-->C: Signaler erreur critique
