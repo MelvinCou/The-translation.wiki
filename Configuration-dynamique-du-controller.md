@@ -30,3 +30,10 @@ Inconvénients :
 
 - indisponible en cas de défaillance réseau
 - doit connaître l'IP du controller
+
+#### Voir plus loin
+
+L'ESP peut fonctionner en mode Client et Point d'accès en même temps :
+
+- Le réseau créé par l'ESP permet de le configurer
+- Le réseau auquel l'ESP se connecte lui permet de se connecter à l'API Dolibarr
