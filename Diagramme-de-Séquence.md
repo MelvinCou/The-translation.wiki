@@ -1,4 +1,4 @@
-# Phase production
+# Fonctionnement du système
 
 ```mermaid
 sequenceDiagram
