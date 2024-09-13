@@ -1,6 +1,6 @@
 Nom | Quantité | Documentation | Description courte
 ---|---|---|---|
-M5GO|1|[m5-docs](https://docs.m5stack.com/en/core/m5go)|Module ESP32 avec écran et speaker
+M5GO (ESP32-D0WDQ6-V3)|1|[m5-docs](https://docs.m5stack.com/en/core/m5go), [esp32](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf&ved=2ahUKEwiywtKW2L2IAxVkVaQEHbrHFFQQFnoECAkQAQ&usg=AOvVaw0aPqs26KTwgQAQ33yEvdPB)|Module ESP32 avec écran et speaker
 GRBL 13.2|1|[m5-docs](https://docs.m5stack.com/en/module/grbl13.2)|Module de pilotage de moteur pas à pas à trois axes
 GoPlus 2|1|[m5-docs](https://docs.m5stack.com/en/module/goplus2)|Module de pilotage pour servomoteur
 Unité HUB|2|[m5-docs](https://docs.m5stack.com/en/unit/hub)|Splitteur GROVE/I2C 1 vers 3
