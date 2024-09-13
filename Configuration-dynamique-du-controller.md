@@ -22,7 +22,11 @@ L'utilisateur doit exécuter des commandes sur un terminal pour lire/modifier la
 
 S'inspirer des [commandes AT](https://docs.espressif.com/projects/esp-at/en/release-v2.2.0.0_esp8266/AT_Command_Set/index.html).
 
-### Serveur Web
+Inconvénients :
+
+- Est archaïque 
+
+### Serveur Web ✅
 
 Lib : https://registry.platformio.org/libraries/gerlech/WebConfig
 
