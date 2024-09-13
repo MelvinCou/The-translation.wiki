@@ -29,3 +29,4 @@ Lib : https://registry.platformio.org/libraries/gerlech/WebConfig
 Inconvénients :
 
 - indisponible en cas de défaillance réseau
+- doit connaître l'IP du controller
