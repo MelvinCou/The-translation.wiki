@@ -20,15 +20,15 @@ Liste des cas pouvant entraîner des erreurs
 
 ###  Erreurs électriques
 
-| Intitulé           | Criticité | Solution | Impact
-| :----------------- | :-------: | :------  | :-----
-| Coupure de courant | Haute     | Persistance dans la flash du SoC | Risque d'incohérences générales.
+| Intitulé           | Criticité | Impact | Solution | Stratégie
+| :----------------- | :-------: | :----- | :------  | :-----
+| Coupure de courant | Haute     | Reboot du système. Perte des données et des actions en cours de traitement. | Persistance dans la flash du SoC | Risque d'incohérences générales.
 
 ### Erreurs mécaniques
 
-| Intitulé           | Criticité | Solution | Impact
-| :----------------- | :-------: | :------  | :-----
-| Colis serrés sur le tapis empêchant le scan d'un ou plusieurs colis | Haute | En cas d'erreur répétée de lecture, ou aucun colis lu depuis un certain temps : affichage erreur. <br> Nécessite une intervention externe. | Arrêt de la chaîne. Elle reprend lorsque la lecture est effective.
+| Intitulé           | Criticité | Impact | Solution | Stratégie
+| :----------------- | :-------: | :----- | :------  | :-----
+| Colis serrés sur le tapis | Haute | Scan d'un ou plusieurs colis empêché | En cas d'erreur répétée de lecture, ou aucun colis lu depuis un certain temps : affichage erreur. | Arrêt de la chaîne. Elle reprend lorsque la lecture est effective. Nécessite une intervention externe.
 | Colis scanné mais "perdu" | Haute | Si le colis scanné n'est pas arrivé au capteur fin de course au bout de X temps : affichage erreur. <br> Nécessite une intervention externe. | Arrêt de la chaîne.
 
 ### Erreurs réseau
