@@ -39,14 +39,3 @@ Liste des cas pouvant entraîner des erreurs
 | :----------------- | :-------: | :------  | :-----
 | Dolibarr retourne excès en stock | Moyenne | Affichage erreur du colis à enlever de la chaîne. Nécessite intervention externe. | Arrêt de la chaîne.
 | Problème Configuration  | Haute | Si une des machines à état n'est pas prête au bout de X temps mais que les autres oui, afficher message d'erreur et reboot. | La chaîne ne peut pas démarrer tant que tout n'est pas prêt.
-
-## Diagramme
-
-[Documentation Mermaid](https://mermaid.js.org/syntax/sequenceDiagram.html)
-
-```mermaid
-sequenceDiagram
-    Alice->>John: Hello John, how are you?
-    John-->>Alice: Great!
-    Alice-)John: See you later!
-```
