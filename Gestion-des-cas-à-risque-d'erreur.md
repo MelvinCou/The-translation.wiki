@@ -8,6 +8,12 @@ Criticité :
 - Moyenne
 - Faible
 
+Impact : impact de l'erreur sur la chaîne
+
+Solution : solution trouvée pour minimiser l'erreur
+
+Stratégie : conséquences de la solution
+
 ## Liste des erreurs
 
 Liste des cas pouvant entraîner des erreurs
