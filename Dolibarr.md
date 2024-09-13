@@ -122,7 +122,8 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
     }`
 
 **Warehouse :**
-`{
+```json
+{
         "libelle": "A",
         "label": "A",
         "description": "",
@@ -193,7 +194,8 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
   "price": "string",
   "dlc": "2024-09-02",
   "dluo": "2024-09-02"
-}`
+}
+```
 
 ### Collection Postman
 
