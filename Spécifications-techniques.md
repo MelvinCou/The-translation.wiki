@@ -2,7 +2,7 @@
 
 - **[PlatformIO](https://docs.platformio.org/en/latest/) :** IDE facilitant le développement de logiciel embarqué, compatible avec de nombreux controlleurs du marché. Facile aussi le débogage et la mise en place de tests unitaires.
 
-- **[FreeRTOS](https://www.freertos.org/Documentation/00-Overview)**: OS permettant la programmation multi-tâches  avec différents niveaux de priorité permettant leur exécution dans un ordre souhaité. Cela répond au besoin de fournir des réponses en temps réel à des événements se produisant dans le monde réel.
+- **[TaskScheduler](https://github.com/arkhipenko/TaskScheduler)**: OS permettant la programmation multi-tâches  avec différents niveaux de priorité permettant leur exécution dans un ordre souhaité. Cela répond au besoin de fournir des réponses en temps réel à des événements se produisant dans le monde réel.
 
 - **[Espressif32](https://docs.platformio.org/en/latest/platforms/espressif32.html) :** librairie permettant d’utiliser le module ESP32 (communication WiFi)
 
