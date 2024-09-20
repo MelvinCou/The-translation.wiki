@@ -28,7 +28,7 @@
     - Servo_write_plusewidth(SERVO_NUM0_PW, 2500)
 ```
 
-* [WebConfig](https://registry.platformio.org/libraries/gerlech/WebConfig) : configuration du controller par interface web
+* **[WebConfig](https://registry.platformio.org/libraries/gerlech/WebConfig)** : configuration du controller par interface web
   * Typage
   * Persistance ([SPIFFS](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/storage/spiffs.html))
 
