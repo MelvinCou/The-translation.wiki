@@ -43,3 +43,29 @@ for (uint8_t i = 0; i < sizeof(reade_buffer); i++) {
   * Persistance ([SPIFFS](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/storage/spiffs.html))
 
 ## Architecture
+
+Architecture globale s'appuyant sur les machines à états.
+
+### Système global et ses sous-systèmes
+![image](https://github.com/user-attachments/assets/119650ad-9a56-480b-94e8-9b8c4058f717)
+
+_Description des états globaux_
+
+![image](https://github.com/user-attachments/assets/69674187-dcff-49a1-8803-3b9a42f62bed)
+
+### Description des différents états des sous-systèmes
+
+![image](https://github.com/user-attachments/assets/8d118ba0-d659-463c-8798-6322686377c5)
+
+![image](https://github.com/user-attachments/assets/6703fb60-695b-4e32-9ad4-6be2f5367dbf)
+
+![image](https://github.com/user-attachments/assets/c4643b6d-889c-4160-ada7-4c7368d645ed)
+
+![image](https://github.com/user-attachments/assets/356ad078-ff31-4c74-af0a-8ea6c1412b3a)
+
+![image](https://github.com/user-attachments/assets/64bac4e2-20c0-4e7a-a0a1-5a28658629f8)
+
+![image](https://github.com/user-attachments/assets/8edcdc74-7276-4cb8-afee-e2606011bc4e)
+
+
+
