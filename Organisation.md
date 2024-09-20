@@ -24,6 +24,8 @@ Yannis : Documentation matériel dans wiki, résolution de l'initialisation de l
 
 ### 20 septembre 2024
 
+**Résumé du travail passé**
+
 Mélodie : Partie documentation librairies (mettre au propre) + Archi (software), divisé par composants.
 	Question : Définir l'emplacement du capteur de présence + Comment s'assurer qu'un colis soit le bon afin d'axer le bras vers le bon entrepôt.
 
@@ -32,3 +34,7 @@ Yanis : Intégration du MVP côté code (composant moteur, recherches à approfo
 Melvin : RAS -> Revoir listing des risques
 
 Paul : Document stratégie de test + Intégration du MVP côté code (Lecteur RFID OK).  
+
+**Tâches réalisées**
+
+Specification des fonctionnalités et de la batterie de test dans le document "Stratégie de tests".
