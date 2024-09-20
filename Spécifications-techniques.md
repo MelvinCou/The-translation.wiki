@@ -4,8 +4,6 @@
 
 - **[TaskScheduler](https://github.com/arkhipenko/TaskScheduler)**: permet la programmation multi-tâches  avec différents niveaux de priorité permettant leur exécution dans un ordre souhaité. Cela répond au besoin de fournir des réponses en temps réel à des événements se produisant dans le monde réel.
 
-- **[Espressif32](https://docs.platformio.org/en/latest/platforms/espressif32.html) :** librairie permettant d’utiliser le module ESP32 (communication WiFi)
-
 - **[M5Stack](https://github.com/m5stack/M5Stack) (inclus M5Core)** : donne accès au matériel intégré des contrôleurs M5Stack Core. Les fonctionnalités de la librairie sont accessible via la classe M5Stack référencé M5. **Exemples :**
 ```
     - M5.Power // contrôle la batterie
@@ -26,6 +24,18 @@
 ```
     - Servo_write_angle(SERVO_NUM0, 0)
     - Servo_write_plusewidth(SERVO_NUM0_PW, 2500)
+```
+
+- **[M5Unit-UHF-RFID](https://github.com/m5stack/M5Unit-UHF-RFID)** : librairie permettant d’utiliser le lecteur RFID. Exemples :
+```
+uhf.begin(&Serial2, 115200, 16, 17, false);
+
+if (uhf.readCard(reade_buffer, sizeof(reade_buffer), 0x04, 0, 0x00000000)) {
+log("Read OK");
+log("Data Content");
+for (uint8_t i = 0; i < sizeof(reade_buffer); i++) {
+   Serial.printf("%x", reade_buffer[i]);
+}
 ```
 
 * **[WebConfig](https://registry.platformio.org/libraries/gerlech/WebConfig)** : configuration du controller par interface web
