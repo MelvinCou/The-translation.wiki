@@ -38,3 +38,4 @@ Paul : Document stratégie de test + Intégration du MVP côté code (Lecteur RF
 **Tâches réalisées**
 
 Specification des fonctionnalités et de la batterie de test dans le document "Stratégie de tests".
+Ajout de details sur la spécification technique.
