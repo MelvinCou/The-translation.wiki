@@ -21,6 +21,7 @@
 * [C/C++ Multi-Threaded Programming](https://www.bogotobogo.com/cplusplus/multithreaded.php)
 * [Documentation PlatformIO](https://docs.platformio.org/en/latest/integration/ide/pioide.html)
 * [Comment rédiger une stratégie de test](https://ittestgroup.com/conseils-actualites/comment-rediger-un-document-de-strategie-de-test/)
+* [PlatformIO avec FreeRTOS](https://docs.platformio.org/en/stable/frameworks/freertos.html)
 
 ## CI avec PlatformIO
 
