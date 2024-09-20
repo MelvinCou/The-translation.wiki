@@ -1,4 +1,4 @@
-## Composant Contrôleur
+## Contrôleur
 
 Présence de deux modes : production et configuration (par souci de sécurité). Possibilité de basculer d'un mode à l'autre.
 
@@ -20,14 +20,14 @@ Présence de deux modes : production et configuration (par souci de sécurité).
     - Requête d'envoi de tag produit
     - Requête de mouvement de stock
 
-## Composant RFID
+## Lecteur RFID
 Scan des tags en mouvements et vérification de leur validité.
 
-## Composant Moteur
+## Moteur
 - Mise en marche du moteur
 - Arrêt du moteur
 
-## Composant Servomoteur
+## Servomoteur
 Bouger le moteur selon un angle précis
 
 ## Détecteur de présence _(en cours)_
