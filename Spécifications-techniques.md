@@ -44,7 +44,7 @@ for (uint8_t i = 0; i < sizeof(reade_buffer); i++) {
 
 ## Architecture
 
-Architecture globale s'appuyant sur les machines à états.
+Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](https://lucid.app/lucidchart/8d2396b8-a6fb-4dba-b231-1b17955e6fb1/edit?viewport_loc=639%2C-601%2C15262%2C8552%2C0_0&invitationId=inv_b90f939d-9997-4453-81a6-074f5a9c208b)
 
 ### Système global et ses sous-systèmes
 ![image](https://github.com/user-attachments/assets/119650ad-9a56-480b-94e8-9b8c4058f717)
