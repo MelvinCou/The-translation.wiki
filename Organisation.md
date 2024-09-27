@@ -39,3 +39,17 @@ Paul : Document stratégie de test + Intégration du MVP côté code (Lecteur RF
 
 Specification des fonctionnalités et de la batterie de test dans le document "Stratégie de tests".
 Ajout de details sur la spécification technique.
+
+### 27 septembre 2024
+
+**Résumé du travail passé**
+
+Mélodie : Specs techniques -> Schéma machines à états + Reprises des specs fonctionnelles.
+
+Yanis : Recherches sur comment lancer la batterie de tests isolés.
+
+Melvin : Specs techniques -> Schéma machines à états
+
+Paul :  RAS
+
+**Tâches réalisées**
