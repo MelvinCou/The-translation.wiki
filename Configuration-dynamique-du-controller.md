@@ -26,7 +26,7 @@ Inconvénients :
 
 - Est archaïque 
 
-### Serveur Web ✅
+### Serveur Web (solution retenue)
 
 Lib : https://registry.platformio.org/libraries/gerlech/WebConfig
 
