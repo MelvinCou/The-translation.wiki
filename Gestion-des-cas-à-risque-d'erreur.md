@@ -29,7 +29,7 @@ Liste des cas pouvant entraîner des erreurs
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
 | Aucun colis lu     | Haute | Plus rien ne se passe sur la chaîne. | En cas d'erreur répétée de lecture, ou aucun colis lu depuis un certain temps : affichage erreur. | Arrêt de la chaîne. L'erreur peut venir du matériel et est donc difficile à prendre en charge. Nécessite une intervention externe.
-| Colis scanné mais "perdu" | Haute | Un colis a été scanné, mais n'est pas détecté par le capteur enfin de chaîne. | Si le colis scanné n'est pas arrivé au capteur fin de course au bout de X temps : affichage erreur. | Arrêt de la chaîne. Nécessite une intervention externe.
+| Colis scanné mais "perdu" | Haute | Un colis a été scanné, mais n'est pas détecté par le capteur en fin de chaîne. | Si le colis scanné n'est pas arrivé au capteur fin de course au bout de X temps : affichage erreur. | Arrêt de la chaîne. Nécessite une intervention externe.
 
 ### Erreurs réseau
 
