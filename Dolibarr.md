@@ -4,7 +4,13 @@ Cette application permet en partie la gestion de stock d’entrepôt de produits
 
 Chaque scan de nouveau paquet entraînera un _StockMovement_ qui contiendra les infos du produit, la quantité et l'entrepôt qui a reçu le nouveau paquet.
 
-# Utilisation de l'API
+## Se créer un token d'accès à l'API
+
+1. Se connecter avec l'utilisateur `admin:admin`.
+2. Naviguer dans `Users and groups` > `SuperAdmin` > `Modify`
+3. Copier la valeur de `Key for API`
+
+## Utilisation de l'API
 
 Pour utiliser l'API Dolibarr, il faut avoir généré une clé API (lors de la création d'un utilisateur via l'interface administrateur).
 Selon ces droits, cet utilisateur pourra voir accès notamment aux Produits, aux Stocks et aux Entrepôts.
