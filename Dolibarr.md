@@ -214,7 +214,7 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
 
 Méthode : GET
 
-URL : /products/{id}
+Route : /products/{id}
 
 Paramètres :
 
@@ -239,7 +239,7 @@ Réponse :
 
 Méthode : POST
 
-URL : /stockmovements
+Route : /stockmovements
 
 Corps : 
 
