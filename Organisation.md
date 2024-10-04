@@ -53,3 +53,17 @@ Melvin : Specs techniques -> Schéma machines à états
 Paul :  RAS
 
 **Tâches réalisées**
+
+04 octobre 2024
+
+Résumé du travail passé
+
+Mélodie : Montée de compétences sur le servomotor, implémentation soon.
+
+Yanis : Stepmotor OK → POC fait sur une autre branche.
+
+Melvin : Reprise des travaux sur l'inclusion des diagrammes dans la génération de PDF. OK
+
+Paul : Continuité et détails des fonctions de tests.
+
+Tâches réalisées
