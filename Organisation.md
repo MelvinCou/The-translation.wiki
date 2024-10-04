@@ -56,7 +56,7 @@ Paul :  RAS
 
 ### 04 octobre 2024
 
-Résumé du travail passé
+**Résumé du travail passé**
 
 Mélodie : Montée de compétences sur le servomotor, implémentation soon.
 
@@ -66,4 +66,11 @@ Melvin : Reprise des travaux sur l'inclusion des diagrammes dans la génération
 
 Paul : Continuité et détails des fonctions de tests.
 
-Tâches réalisées
+Futures focalisations :
+
+- MVP
+
+Questions à poser Follow-UP :
+
+- Peut-on utiliser un capteur à ultrasons pour vérifier si un colis est passé en fin de chaîne ?
+- Où/comment le placer ?
