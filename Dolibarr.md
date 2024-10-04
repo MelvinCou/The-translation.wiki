@@ -227,7 +227,7 @@ Réponse :
   "id": "integer in string",
   "fk_default_warehouse": "integer in string",
   "stock_warehouse": {
-    "string": {
+    "integer in string": {
       "real": "number in string",
       "id": "integer in string"
     }
