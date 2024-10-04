@@ -208,6 +208,51 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
 }
 ```
 
+### Requêtes
+
+#### Récupération de l'entrepôt d'un produit
+
+Méthode : GET
+
+URL : /products/{id}
+
+Paramètres :
+
+- includestockdata : integer
+
+Réponse :
+
+```json
+{
+  "id": "integer in string",
+  "fk_default_warehouse": "integer in string",
+  "stock_warehouse": {
+    "string": {
+      "real": "number in string",
+      "id": "integer in string"
+    }
+  }
+}
+```
+
+#### Création de mouvement de stock
+
+Méthode : POST
+
+URL : /stockmovements
+
+Corps : 
+
+```json
+{
+  "product_id": "integer",
+  "warehouse_id": "integer",
+  "qty": "number"
+}
+```
+
+Réponse : integer
+
 ### Collection Postman
 
 Lien pour télécharger la collection Postman : 
