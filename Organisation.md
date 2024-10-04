@@ -66,11 +66,11 @@ Melvin : Reprise des travaux sur l'inclusion des diagrammes dans la génération
 
 Paul : Continuité et détails des fonctions de tests.
 
-Futures focalisations :
+**Futures focalisations**
 
 - MVP
 
-Questions à poser Follow-UP :
+**Questions à poser Follow-UP**
 
 - Peut-on utiliser un capteur à ultrasons pour vérifier si un colis est passé en fin de chaîne ?
 - Où/comment le placer ?
