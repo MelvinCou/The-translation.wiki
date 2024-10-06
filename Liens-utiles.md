@@ -18,7 +18,7 @@
 # FreeRTOS
 
 * [Créer des tâches](https://www.freertos.org/Documentation/02-Kernel/04-API-references/01-Task-creation/00-TaskHandle)
-* [ESP-IDF APIs)(https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/freertos.html) 
+* [ESP-IDF APIs](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/freertos.html) 
 
 # CI avec PlatformIO
 
