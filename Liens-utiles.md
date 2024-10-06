@@ -15,7 +15,12 @@
 * [API REST Dolibarr](https://wiki.dolibarr.org/index.php?title=Module_Web_Services_API_REST_(d%C3%A9veloppeur))
 * [Image Docker](https://hub.docker.com/r/dolibarr/dolibarr)
 
-## CI avec PlatformIO
+# FreeRTOS
+
+* [Créer des tâches](https://www.freertos.org/Documentation/02-Kernel/04-API-references/01-Task-creation/00-TaskHandle)
+* [ESP-IDF APIs)(https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/freertos.html) 
+
+# CI avec PlatformIO
 
 * [pio ci](https://docs.platformio.org/en/stable/core/userguide/cmd_ci.html)
 * [Analyse de code](https://docs.platformio.org/en/stable/advanced/static-code-analysis/index.html) (par exemple [Clang-Tidy](https://docs.platformio.org/en/stable/advanced/static-code-analysis/tools/clang-tidy.html))
