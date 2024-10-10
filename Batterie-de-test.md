@@ -3,13 +3,13 @@ Batterie de test :
 Prévoir une batterie de test lancer via l’écran, pour chaque test.
 Cela consisterait à poser une série de questions à l’utilisateur après une action.
 
-Test écran :
-Action : tenter d’afficher le menu
-Attendu : l’utilisateur est censé voir l’affichage
+`Test écran :`
+`Action : tenter d’afficher le menu`
+`Attendu : l’utilisateur est censé voir l’affichage`
 
-Test configuration :
-Action : afficher des valeurs de configuration (SSID, URL Dolibarr, …)
-Question : demander si les informations affichées sont correctes (oui / non)
+`Test configuration :`
+`Action : afficher des valeurs de configuration (SSID, URL Dolibarr, …)`
+`Question : demander si les informations affichées sont correctes (oui / non)`
 
 Test moteur pas à pas :
 Action : lancer le moteur pendant X secondes
