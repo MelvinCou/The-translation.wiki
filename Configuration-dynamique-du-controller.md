@@ -33,7 +33,7 @@ Lib : https://registry.platformio.org/libraries/gerlech/WebConfig
 Inconvénients :
 
 - indisponible en cas de défaillance réseau
-- doit connaître l'IP du controller
+- doit connaître l'IP du controller (afficher l'IP sur l'écran)
 
 #### Voir plus loin
 
