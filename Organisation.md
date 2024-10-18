@@ -75,7 +75,7 @@ Paul : Continuité et détails des fonctions de tests.
 - Peut-on utiliser un capteur à ultrasons pour vérifier si un colis est passé en fin de chaîne ?
 - Où/comment le placer ?
 
-Compte rendu FU : 
+## Compte rendu FU : 
 - Plutôt satisfait,
 - revoir le diagramme de composant + revoir la verticalité sur les diagrammes d'état,
 - Passage état configuration à production → demander à l'utilisateur confirmation pour lancement du système et donc du tapis roulant. (notion de sécurité humaine),
