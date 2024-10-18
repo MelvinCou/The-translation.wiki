@@ -52,7 +52,7 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ### Diagramme d'infrastructure
 
-![infra](https://github.com/user-attachments/assets/26562e1d-e1cf-49ae-8fdb-c2506a8c8cbc)
+![infra](https://github.com/user-attachments/assets/ef1d9b07-8ecf-4901-89e6-452b4300bbbf)
 
 ### Description des états globaux
 
