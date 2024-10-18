@@ -49,6 +49,10 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 ### Système global et ses sous-systèmes
 ![image](https://github.com/user-attachments/assets/119650ad-9a56-480b-94e8-9b8c4058f717)
 
+### Diagramme d'architecture
+
+![infra](https://github.com/user-attachments/assets/9fc9162a-d108-49b7-b928-7c414b03e3a4)
+
 _Description des états globaux_
 
 ![image](https://github.com/user-attachments/assets/69674187-dcff-49a1-8803-3b9a42f62bed)
