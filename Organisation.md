@@ -93,8 +93,9 @@ Ce qu'on a réussi à faire :
   - Définir la vitesse pour que les colis avances sans intéruption
 - Servomoteur
   - Définir les angles pour diriger vers le bon entrepôt
+  - Pas possible de configurer la vitesse
 - RFID
-  - Lire un colis
+  - Lire un colis statique
 
 Problématiques :
 
