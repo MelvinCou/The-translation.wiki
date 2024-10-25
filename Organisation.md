@@ -91,11 +91,14 @@ Ce qu'on a réussi à faire :
 
 - GRBL
   - Définir la vitesse pour que les colis avances sans intéruption
+  - Sur la broche **X**BBAA
 - Servomoteur
   - Définir les angles pour diriger vers le bon entrepôt
   - Pas possible de configurer la vitesse
+  - Sur la broche **1**SVG
 - RFID
   - Lire un colis statique
+  - Identifié peu importe où on le met
 
 Problématiques :
 
