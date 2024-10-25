@@ -235,6 +235,8 @@ Réponse :
 }
 ```
 
+Ou en filtrant par code barre : `http://localhost/api/index.php/products?limit=1&mode=1&sqlfilters=(t.barcode%3A%3D%3A'$__CODEBARE__')`
+
 #### Création de mouvement de stock
 
 Méthode : POST
