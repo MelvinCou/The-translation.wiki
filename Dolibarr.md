@@ -210,17 +210,28 @@ Si vous utiliser Postman, cela correspondra à l'image suivante :
 
 ### Requêtes
 
+1. Récupérer l'entrepôt par défaut du produit
+2. Faire le mouvement de stock depuis l'autre dépôt disponible (sachant qu'il y en a un pour les colis en erreur)
+
 #### Récupération de l'entrepôt d'un produit
 
 Méthode : GET
 
-Route : /products/{id}
+Route : /products
 
 Paramètres :
 
-- includestockdata : integer
+- limit : integer
+  - Limiter la sortie à un nombre d'entrées
+- mode : integer
+  - Définit les types de produit cherché
+  - 0 : tout ; 1 : que les produits ; 2 : que les services
+- sqlfilters : string
+  - filtrage
 
-Réponse :
+Exemple de requête de filtre par code barre : `http://localhost/api/index.php/products?limit=1&mode=1&sqlfilters=(t.barcode%3A%3D%3A'$__CODEBARE__')`
+
+Réponse `200` :
 
 ```json
 {
@@ -235,7 +246,16 @@ Réponse :
 }
 ```
 
-Ou en filtrant par code barre : `http://localhost/api/index.php/products?limit=1&mode=1&sqlfilters=(t.barcode%3A%3D%3A'$__CODEBARE__')`
+Réponse `404` :
+
+```json
+{
+  "error": {
+    "code": 404,
+    "message": "Not Found: No product found"
+  }
+}
+```
 
 #### Création de mouvement de stock
 
