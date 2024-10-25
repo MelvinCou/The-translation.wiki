@@ -5,6 +5,7 @@
 * https://docs.m5stack.com/en/unit/rfid
 * https://docs.m5stack.com/en/unit/hub
 * http://docs.m5stack.com/en/core/m5go
+* [Addresses I2C](https://static-cdn.m5stack.com/image/m5-docs_table/I2C_Address.pdf)
 * IDE
   * Arduino IDE [installation](https://docs.m5stack.com/en/arduino/arduino_ide), [setup](https://docs.m5stack.com/en/arduino/m5core/program)
   * PlatformIO https://docs.platformio.org/en/stable/boards/espressif32/m5stack-core-esp32.html
