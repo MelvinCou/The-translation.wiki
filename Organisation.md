@@ -82,3 +82,20 @@ Paul : Continuité et détails des fonctions de tests.
 - mode maintenance, pouvoir donner accès aux users de lancement de chaque test. (non prioritaire),
 - revoir la notion de DNS par rapport à l'exposition du web server de l'ESP32, essayer de retrouver l'IP du contrôleur pour l'afficher sur l'écran,
 - reprendre et implémenter le sensor. Définir son emplacement, sa fiche hardware etc..
+
+### 25 octobre 2024
+
+Retours Session de tests
+
+Ce qu'on a réussi à faire :
+
+- GRBL
+  - Définir la vitesse pour que les colis avances sans intéruption
+- Servomoteur
+  - Définir les angles pour diriger vers le bon entrepôt
+- RFID
+  - Lire un colis
+
+Problématiques :
+
+- Faire fonctionner le GRBL et le RFID en même temps
