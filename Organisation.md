@@ -85,7 +85,7 @@ Paul : Continuité et détails des fonctions de tests.
 
 ### 25 octobre 2024
 
-Retours Session de tests
+## Retours Session de tests
 
 Ce qu'on a réussi à faire :
 
