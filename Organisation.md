@@ -103,3 +103,4 @@ Ce qu'on a réussi à faire :
 Problématiques :
 
 - Faire fonctionner le GRBL et le RFID en même temps
+- Comment placer le capteur à ultrasons ?
