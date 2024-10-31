@@ -229,7 +229,12 @@ Paramètres :
 - sqlfilters : string
   - filtrage
 
-Exemple de requête de filtre par code barre : `http://localhost/api/index.php/products?limit=1&mode=1&sqlfilters=(t.barcode%3A%3D%3A'$__CODEBARE__')`
+Exemple de requête de filtre par code barre : 
+
+```sh
+# %3A%3D%3A => :=: (encodage en url)
+http://localhost/api/index.php/products?limit=1&mode=1&sqlfilters=(t.barcode%3A%3D%3A'$__CODEBARE__')
+```
 
 Réponse `200` :
 
