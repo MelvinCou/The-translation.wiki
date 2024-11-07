@@ -285,3 +285,12 @@ Réponse : integer
 Lien pour télécharger la collection Postman : 
 [Dolibarr API.postman_collection.json](https://github.com/user-attachments/files/16839014/Dolibarr.API.postman_collection.json)
 
+# Procédure pour ajouter des produits à Dolibarr
+
+0. Si besoin de mettre un code barre spécifique, scanner un colis pour connaître son code barre
+1. Créer un produit depuis l'interface de Dolibarr
+  - Tag
+  - Entrepôt par défaut
+  - Code barre
+2. Créer une backup depuis l'interface d'administration
+3. Remplacer le fichier `dolibarr/mysql-dump.sql` du repo et faire une PR
