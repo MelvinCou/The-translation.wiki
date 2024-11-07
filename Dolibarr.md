@@ -289,8 +289,8 @@ Lien pour télécharger la collection Postman :
 
 0. Si besoin de mettre un code barre spécifique, scanner un colis pour connaître son code barre
 1. Créer un produit depuis l'interface de Dolibarr
-    - Tag
+    - Référence
     - Entrepôt par défaut
     - Code barre
-2. Créer une backup depuis l'interface d'administration
+2. Créer une backup depuis l'interface d'administration (laisser les paramètres par défaut)
 3. Remplacer le fichier `dolibarr/mysql-dump.sql` du repo et faire une PR
