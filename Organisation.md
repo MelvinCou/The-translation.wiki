@@ -116,3 +116,10 @@ Yanis : servomotor → angle et vitesse OK (code poussé), recherche sur le mote
 Melvin : CI sur la compilation du projet OK, API Dolibarr → PR clarifiée OK.
 
 Paul : Rien, sorry guys.
+
+## OBJECTIFS
+- Mode maintenance → tester unitairement chaque modules et sa documentation (manuel d'utilisation)
+Mélodie sur mode maintenance
+Yanis, fixer les problèmes du moteur 
+Melvin, Dolibarr et refacto, mode configuration
+Paul, documentation et manuel utilisateur, refaire les corrections du FU précédent, revoir les dépendances entre les machines à état (refaire sur Lucid)
