@@ -104,3 +104,15 @@ Problématiques :
 
 - Faire fonctionner le GRBL et le RFID en même temps
 - Comment placer le capteur à ultrasons ?
+
+### 08 novembre 2024
+
+**Résumé du travail passé**
+
+Mélodie : prise de l'issue servomotor, Yanis était dessus aussi en parallèle
+
+Yanis : servomotor → angle et vitesse OK (code poussé), recherche sur le moteur et son fonctionnement → en cours.
+
+Melvin : CI sur la compilation du projet OK, API Dolibarr → PR clarifiée OK.
+
+Paul : Rien, sorry guys.
