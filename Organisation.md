@@ -117,9 +117,27 @@ Melvin : CI sur la compilation du projet OK, API Dolibarr → PR clarifiée OK.
 
 Paul : Rien, sorry guys.
 
+### 15 novembre 2024
+
+**Résumé du travail passé**
+
+Mélodie : Pas d'avancé majeure. Travail à faire sur le switch des différents modes. 
+
+Yanis : Fix des problèmes du moteur principal. 
+
+Melvin : Pas d'avancé. Travail à faire sur le mode configuration → Utiliser la librairie pour créer le formulaire.
+
+Paul : Début du document Maintenance Manual. Reste sur cette lancée et modification des diagrammes de machines à état.
+
+Sensor en attente. Considéré comme bonus, à reprendre si il reste du temps.
+
 ## OBJECTIFS
 - Mode maintenance → tester unitairement chaque modules et sa documentation (manuel d'utilisation)
+
 Mélodie sur mode maintenance
-Yanis, fixer les problèmes du moteur 
+
+Yanis, fixer les problèmes du moteur → OK
+
 Melvin, Dolibarr et refacto, mode configuration
+
 Paul, documentation et manuel utilisateur, refaire les corrections du FU précédent, revoir les dépendances entre les machines à état (refaire sur Lucid)
