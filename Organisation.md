@@ -129,8 +129,17 @@ Melvin : Pas d'avancé. Travail à faire sur le mode configuration → Utiliser 
 
 Paul : Début du document Maintenance Manual. Reste sur cette lancée et modification des diagrammes de machines à état.
 
-Sensor en attente. Considéré comme bonus, à reprendre si il reste du temps.
+### 21 novembre 2024
 
+**Résumé du travail passé**
+
+Mélodie : Mode maintenance version 1 OK. Soucis avec le RFID
+
+Yanis : Revu PR Melvin
+
+Melvin : Configuration du micro contrôleur avec l'interface web → manque le reset.  
+
+Paul : Continuation du document Maintenance Manual. Modification des diagrammes de machines à état pour les dépendances.
 
 ## OBJECTIFS
 - Mode maintenance → tester unitairement chaque modules et sa documentation (manuel d'utilisation)
