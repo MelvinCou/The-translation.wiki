@@ -30,6 +30,8 @@ Inconvénients :
 
 Lib : https://registry.platformio.org/libraries/gerlech/WebConfig
 
+![image](https://github.com/user-attachments/assets/2c3cb399-0148-40dd-852d-32e5f3fed768)
+
 Inconvénients :
 
 - indisponible en cas de défaillance réseau
