@@ -20,7 +20,7 @@ Mélodie : Semaine dernière -> Dolibarr exploration de l'api -> Page Wiki
 	+ Cas d'API pour tester sur Postman
 	Issue create software documentation
 
-Yannis : Documentation matériel dans wiki, résolution de l'initialisation de l'IDE.
+Yanis : Documentation matériel dans wiki, résolution de l'initialisation de l'IDE.
 
 ### 20 septembre 2024
 
