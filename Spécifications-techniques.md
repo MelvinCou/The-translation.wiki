@@ -60,14 +60,14 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ### Description des différents états des sous-systèmes
 
-![web interface](https://github.com/user-attachments/assets/8f558632-dd73-48db-9b72-744faea8dd08)
+![web interface](https://github.com/user-attachments/assets/02ccdb2b-39c2-431c-81a0-d9ed8cb314ae)
 
-![api client](https://github.com/user-attachments/assets/c7d99df3-9b6a-46d9-af4a-43ab893c23e7)
+![api client](https://github.com/user-attachments/assets/1c254acd-4e2a-46d7-8237-64dc1117d1b8)
 
-![motor](https://github.com/user-attachments/assets/dcb09680-b2e7-4be9-b91a-5f3df80261cf)
+![motor](https://github.com/user-attachments/assets/d918563d-de76-4a2b-b944-fc0b6c44e110)
 
-![servomotor](https://github.com/user-attachments/assets/43d03afd-65db-424f-aeb2-f77eee55263f)
+![servomotor](https://github.com/user-attachments/assets/7ad34f23-868f-4339-8bd9-c3c737c0f64d)
 
-![screen](https://github.com/user-attachments/assets/a2ffeb87-00e0-4817-bdf0-f55283ec0be0)
+![screen](https://github.com/user-attachments/assets/41253485-2025-4600-96fb-91e85a4b1e94)
 
-![rfid](https://github.com/user-attachments/assets/a68c16c0-df9a-4086-81e9-6ccc8b0f8bbe)
+![rfid](https://github.com/user-attachments/assets/9898b37f-7f1b-42a5-ad09-125ac4fe9174)
