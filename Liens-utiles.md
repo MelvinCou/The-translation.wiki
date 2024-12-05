@@ -1,5 +1,6 @@
 # M5Stack
 
+* [Documentation générale](https://docs.m5stack.com/en/download)
 * https://docs.m5stack.com/en/module/goplus2
 * http://docs.m5stack.com/en/module/grbl13.2
 * https://docs.m5stack.com/en/unit/rfid
@@ -9,6 +10,7 @@
 * IDE
   * Arduino IDE [installation](https://docs.m5stack.com/en/arduino/arduino_ide), [setup](https://docs.m5stack.com/en/arduino/m5core/program)
   * PlatformIO https://docs.platformio.org/en/stable/boards/espressif32/m5stack-core-esp32.html
+* [Schéma electronique](https://github.com/m5stack/M5_Hardware/blob/master/Schematics/Base26_DMX_V1.0_Main.pdf)
 
 # Dolibarr
 
