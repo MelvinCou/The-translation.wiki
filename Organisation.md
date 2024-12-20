@@ -151,3 +151,18 @@ Yanis, fixer les problèmes du moteur → OK
 Melvin, Dolibarr et refacto, mode configuration
 
 Paul, documentation et manuel utilisateur, refaire les corrections du FU précédent, revoir les dépendances entre les machines à état (refaire sur Lucid)
+
+### 20 décembre 2024
+
+**Résumé du travail passé**
+
+Mélodie : RAS, part sur le servomotor et essaie de mettre en place la machine à état
+
+Yanis : Capteur RFID de fin de course, Refacto du code, intégration d'un simulateur.
+
+Melvin : Mode prod machine à état Dolibarr OK. Pré-implémentation des autres machines à état (RFID et servomotor).
+
+Paul : Fix de la position par défaut du servomotor OK.
+
+INFO → Warehouse de défaut à droite.
+Cas de deux colis ayant le même tag RFID et collé, pas de gestion d'erreur.. Obligation de garder une distance, à compléter et à documenter.
