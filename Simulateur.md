@@ -89,8 +89,9 @@ subgraph Application Process
   App --> HW
   App --> FreeRTOS
   HW --> FreeRTOS
-  FreeRTOS --> L
 end
+
+FreeRTOS --> L
 
 subgraph Control Process
   SC <-. "Unix Socket" .-> HW
@@ -103,6 +104,10 @@ end
 
 Le code applicatif de *TheTranslation* est lancé sur le PC hôte grâce à l’environnement Linux pour FreeRTOS/ESP-IDF. L’environnement est intégré à PlatformIO grace à la plateforme faîte-maison [MisterPeModder/pio-esp32-hosted](https://github.com/MisterPeModder/pio-esp32-hosted).
 La couche matérièle/pilotes est remplacée par des imitations qui envoie et reçoit des messages au processus *contrôleur*.
+
+**Détail d’implémentation**
+Afin d'implementer la fonction "Réinitialiser" du simulateur, l'*application simulée* est en fait composée de ***deux*** processus : ***watchdog*** et ***simulation***.
+Le processus *watchdog* à pour rôle de (re)-lancer le processus *simulation* à chaque fois qu'elle quite sans plantage (c.à.d. via la commande "Réinitialiser".
 
 ### Contrôleur
 
