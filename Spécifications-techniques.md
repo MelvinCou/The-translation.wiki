@@ -48,11 +48,11 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ### Système global et ses sous-systèmes
 
-![image](https://github.com/user-attachments/assets/119650ad-9a56-480b-94e8-9b8c4058f717)
+![Système global](https://github.com/user-attachments/assets/bc5a8a0e-5618-4d0b-9459-3246dcafa697)
 
 ### Diagramme d'infrastructure
 
-![infra](https://github.com/user-attachments/assets/ef1d9b07-8ecf-4901-89e6-452b4300bbbf)
+![infra](https://github.com/user-attachments/assets/a8ac7079-8b46-46f4-afeb-6beed37efe34)
 
 ### Description des états globaux
 
@@ -62,12 +62,12 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ![web interface](https://github.com/user-attachments/assets/e9bfe034-1e4d-468d-ac72-e2aedffc05f3)
 
-![api client](https://github.com/user-attachments/assets/1c254acd-4e2a-46d7-8237-64dc1117d1b8)
+![api client](https://github.com/user-attachments/assets/6654dcd8-1597-4a6a-bc21-f7deb55377c7)
 
-![motor](https://github.com/user-attachments/assets/d918563d-de76-4a2b-b944-fc0b6c44e110)
+![conveyor](https://github.com/user-attachments/assets/a2452d1f-9046-4b24-a1c6-c7114425d26e)
 
-![servomotor](https://github.com/user-attachments/assets/7ad34f23-868f-4339-8bd9-c3c737c0f64d)
+![sorter](https://github.com/user-attachments/assets/cf8a8f3a-6d32-41ef-87f8-52453158c27a)
 
-![screen](https://github.com/user-attachments/assets/41253485-2025-4600-96fb-91e85a4b1e94)
+![screen](https://github.com/user-attachments/assets/d3e4379b-81c2-46d3-983e-66413c888b48)
 
-![rfid](https://github.com/user-attachments/assets/9898b37f-7f1b-42a5-ad09-125ac4fe9174)
+![rfid](https://github.com/user-attachments/assets/c8dc5e9f-2e37-49fd-893b-523826879e64)
