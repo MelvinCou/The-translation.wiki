@@ -48,7 +48,7 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ### Système global et ses sous-systèmes
 
-![Système global](https://github.com/user-attachments/assets/bc5a8a0e-5618-4d0b-9459-3246dcafa697)
+![global system](https://github.com/user-attachments/assets/518d41f5-027a-4de2-b5ae-293a578e3798)
 
 ### Diagramme d'infrastructure
 
@@ -56,7 +56,7 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ### Description des états globaux
 
-![global](https://github.com/user-attachments/assets/549f76aa-4336-4ed0-99f2-52e44f445d8a)
+![global stats](https://github.com/user-attachments/assets/549f76aa-4336-4ed0-99f2-52e44f445d8a)
 
 ### Description des différents états des sous-systèmes
 
