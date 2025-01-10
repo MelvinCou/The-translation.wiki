@@ -166,3 +166,15 @@ Paul : Fix de la position par défaut du servomotor OK.
 
 INFO → Warehouse de défaut à droite.
 Cas de deux colis ayant le même tag RFID et collé, pas de gestion d'erreur.. Obligation de garder une distance, à compléter et à documenter.
+
+### 10 janvier 2024
+
+**Résumé du travail passé**
+
+Mélodie : Servomotor et sa vitesse de déplacement OK, vérification de Dolibarr RFID sorter sur la coordination OK. (Tout en mode production).
+
+Yanis : Simulateur OK. 
+
+Melvin : Mode production avec machines à état OK. Revu des diagrammes et corrections de ceux-ci.  
+
+Paul : 
