@@ -68,6 +68,4 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ![sorter](https://github.com/user-attachments/assets/cf8a8f3a-6d32-41ef-87f8-52453158c27a)
 
-![screen](https://github.com/user-attachments/assets/d3e4379b-81c2-46d3-983e-66413c888b48)
-
 ![rfid](https://github.com/user-attachments/assets/c8dc5e9f-2e37-49fd-893b-523826879e64)
