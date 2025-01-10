@@ -64,7 +64,7 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ![api client](https://github.com/user-attachments/assets/6654dcd8-1597-4a6a-bc21-f7deb55377c7)
 
-![conveyor](https://github.com/user-attachments/assets/a2452d1f-9046-4b24-a1c6-c7114425d26e)
+![conveyor](https://github.com/user-attachments/assets/dcba839e-6a9c-4e38-ab11-c1bac30445d8)
 
 ![sorter](https://github.com/user-attachments/assets/cf8a8f3a-6d32-41ef-87f8-52453158c27a)
 
