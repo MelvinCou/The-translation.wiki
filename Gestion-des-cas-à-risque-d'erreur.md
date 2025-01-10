@@ -22,7 +22,7 @@ Liste des cas pouvant entraîner des erreurs
 
 | Intitulé           | Criticité | Impact | Solution | Stratégie
 | :----------------- | :-------: | :----- | :------  | :-----
-| Coupure de courant | Haute     | Reboot du système. Perte des données et des actions en cours de traitement. | Persistance dans la flash du SoC | Risque d'incohérences générales.
+| Coupure de courant | Haute     | Reboot du système. Perte des données et des actions en cours de traitement. | Rien : le système n'est pas capable de le détecter | Nécessite une intervention externe pour enlever les colis déjà présents sur la chaîne.
 
 ### Erreurs mécaniques
 
