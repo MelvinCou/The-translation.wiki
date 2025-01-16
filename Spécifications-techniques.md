@@ -58,6 +58,10 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ![global stats](https://github.com/user-attachments/assets/549f76aa-4336-4ed0-99f2-52e44f445d8a)
 
+### Dépendances entr les sous-systèmes
+
+![dependencies](https://github.com/user-attachments/assets/387ac474-f639-4523-b5da-6e4b817f61e2)
+
 ### Description des différents états des sous-systèmes
 
 ![web interface](https://github.com/user-attachments/assets/e9bfe034-1e4d-468d-ac72-e2aedffc05f3)
