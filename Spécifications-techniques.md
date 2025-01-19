@@ -48,7 +48,7 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ### Système global et ses sous-systèmes
 
-![global system](https://github.com/user-attachments/assets/518d41f5-027a-4de2-b5ae-293a578e3798)
+![global system](https://github.com/user-attachments/assets/1283ab26-6a14-4af1-8dc0-8109cf51b2e1)
 
 ### Diagramme d'infrastructure
 
@@ -58,18 +58,18 @@ Architecture globale s'appuyant sur les machines à états. [Schéma Lucid](http
 
 ![global stats](https://github.com/user-attachments/assets/549f76aa-4336-4ed0-99f2-52e44f445d8a)
 
-### Dépendances entr les sous-systèmes
+### Dépendances entre les sous-systèmes
 
-![dependencies](https://github.com/user-attachments/assets/387ac474-f639-4523-b5da-6e4b817f61e2)
+![dependencies](https://github.com/user-attachments/assets/667a3e25-0e62-498b-ae14-607a635d3aa9)
 
 ### Description des différents états des sous-systèmes
 
 ![web interface](https://github.com/user-attachments/assets/e9bfe034-1e4d-468d-ac72-e2aedffc05f3)
 
-![api client](https://github.com/user-attachments/assets/5c5a84be-5537-4396-ac27-694dff907a55)
+![API client](https://github.com/user-attachments/assets/05bfc2be-3316-48ed-840a-8e73336add02)
 
-![conveyor](https://github.com/user-attachments/assets/8e00203a-967a-45ed-9e37-3e4ddbb82dc6)
+![conveyor](https://github.com/user-attachments/assets/f7d6c710-f511-416a-8703-d0f0987e0080)
 
-![sorter](https://github.com/user-attachments/assets/cf8a8f3a-6d32-41ef-87f8-52453158c27a)
+![sorter](https://github.com/user-attachments/assets/b4336c64-cbe0-466d-bc29-d3a14b0e10f5)
 
-![rfid](https://github.com/user-attachments/assets/c8dc5e9f-2e37-49fd-893b-523826879e64)
+![rfid](https://github.com/user-attachments/assets/b4dc1012-48b1-4283-ba7a-f5eb6a829d59)
