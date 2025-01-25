@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/MelvinCou/The-translation/blob/expermiment/simulator/docs/imgs/simulator-gui.png?raw=true" height=500 alt="Simulator Window">
+<img src="https://github.com/MelvinCou/The-translation/blob/main/docs/imgs/simulator-gui.png?raw=true" height=500 alt="Simulator Window">
 </p>
 
 <hr>
